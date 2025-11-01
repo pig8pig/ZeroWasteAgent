@@ -1,0 +1,2 @@
+# ZeroWasteAgent
+for AgentVerse Hackathon
